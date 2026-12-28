@@ -3,7 +3,7 @@ const fs=require('fs');
 const app=express();
 
 app.get('/', (req,res)=>{
-    fs.readFile('./pages/Display.html', 'utf8', (err,data)=>{
+    fs.readFile('./pages/Display.html', 'UTF-8', (err,data)=>{
         if(err){
             console.log("Error!!");
         }
@@ -11,7 +11,7 @@ app.get('/', (req,res)=>{
     });
 });
 app.get('/gallery', (req,res)=>{
-    fs.readFile('./pages/Gallery.html', 'utf8', (err,data)=>{
+    fs.readFile('./pages/Gallery.html', 'UTF-8', (err,data)=>{
         if(err){
             console.log("Error!!");
         }
@@ -19,7 +19,7 @@ app.get('/gallery', (req,res)=>{
     });
 });
 app.get('/service', (req,res)=>{
-    fs.readFile('./pages/Services.html', 'utf8', (err,data)=>{
+    fs.readFile('./pages/Services.html', 'UTF-8', (err,data)=>{
         if(err){
             console.log("Error!!");
         }
