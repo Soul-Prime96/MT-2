@@ -4,16 +4,25 @@ const app=express();
 
 app.get('/', (req,res)=>{
     fs.readFile('./pages/Display.html', 'utf8', (err,data)=>{
+        if(err){
+            console.log("Error!!");
+        }
         res.send(data);
     });
 });
 app.get('/gallery', (req,res)=>{
     fs.readFile('./pages/Gallery.html', 'utf8', (err,data)=>{
+        if(err){
+            console.log("Error!!");
+        }
         res.send(data);
     });
 });
 app.get('/service', (req,res)=>{
     fs.readFile('./pages/Services.html', 'utf8', (err,data)=>{
+        if(err){
+            console.log("Error!!");
+        }
         res.send(data);
     });
 });
