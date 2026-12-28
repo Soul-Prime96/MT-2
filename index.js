@@ -1,0 +1,25 @@
+const express=require('express');
+const fs=require('fs');
+const app=express();
+
+app.get('/', (req,res)=>{
+    fs.readFile('./pages/Display.html', 'utf8', (err,data)=>{
+        res.send(data);
+    });
+});
+app.get('/gallery', (req,res)=>{
+    fs.readFile('./pages/Gallery.html', 'utf8', (err,data)=>{
+        res.send(data);
+    });
+});
+app.get('/service', (req,res)=>{
+    fs.readFile('./pages/Services.html', 'utf8', (err,data)=>{
+        res.send(data);
+    });
+});
+
+
+
+app.listen(8000, ()=>{
+    console.log('Server running at http://localhost:8000/')
+})  
